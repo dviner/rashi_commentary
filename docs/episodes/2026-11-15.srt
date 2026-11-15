@@ -1,0 +1,816 @@
+1
+00:00:00,000 --> 00:00:03,120
+Welcome to Rashi in Brief, where each week
+
+2
+00:00:03,200 --> 00:00:05,922
+we explore the Torah portion through the brilliant
+
+3
+00:00:05,982 --> 00:00:09,042
+and probing eyes of Rashi, the great medieval
+
+4
+00:00:09,109 --> 00:00:10,242
+commentator.
+
+5
+00:00:10,418 --> 00:00:14,242
+This week's portion is called Vayetzei, which means
+
+6
+00:00:14,362 --> 00:00:17,202
+"and he went out," and it follows Jacob
+
+7
+00:00:17,255 --> 00:00:19,682
+as he leaves his family home and journeys
+
+8
+00:00:19,746 --> 00:00:23,362
+into a world of dreams, love, deception, and
+
+9
+00:00:23,435 --> 00:00:26,002
+ultimately, the building of a family that will
+
+10
+00:00:26,059 --> 00:00:31,447
+become the people of Israel.Vayetzei covers an enormous
+
+11
+00:00:31,500 --> 00:00:32,887
+sweep of Jacob's life.
+
+12
+00:00:33,100 --> 00:00:35,687
+He flees from his brother Esau, has the
+
+13
+00:00:35,744 --> 00:00:38,487
+famous dream of a ladder reaching to heaven,
+
+14
+00:00:38,597 --> 00:00:41,047
+arrives in Haran where he falls in love
+
+15
+00:00:41,079 --> 00:00:43,927
+with Rachel, works seven years for her hand
+
+16
+00:00:43,980 --> 00:00:46,647
+in marriage only to be tricked into marrying
+
+17
+00:00:46,687 --> 00:00:49,767
+her sister Leah first, and then works another
+
+18
+00:00:49,834 --> 00:00:51,207
+seven years for Rachel.
+
+19
+00:00:51,415 --> 00:00:54,407
+Over the course of the portion, eleven of
+
+20
+00:00:54,474 --> 00:00:56,887
+Jacob's twelve sons are born, along with his
+
+21
+00:00:56,931 --> 00:01:00,567
+daughter Dinah, and Jacob eventually grows wealthy and
+
+22
+00:01:00,620 --> 00:01:02,647
+prepares to leave Laban's household.
+
+23
+00:01:02,914 --> 00:01:06,647
+It's a portion packed with drama, emotion, and
+
+24
+00:01:06,727 --> 00:01:08,567
+complex family dynamics.
+
+25
+00:01:08,940 --> 00:01:12,247
+Rashi, as always, is drawn to the small
+
+26
+00:01:12,327 --> 00:01:15,767
+details that most readers glide right past: an
+
+27
+00:01:15,837 --> 00:01:19,447
+unusual word order, a seemingly extra phrase, a
+
+28
+00:01:19,559 --> 00:01:21,767
+verb in an unexpected tense.
+
+29
+00:01:22,060 --> 00:01:26,327
+In this portion especially, Rashi pays close attention
+
+30
+00:01:26,354 --> 00:01:29,207
+to the precise language of names, the hidden
+
+31
+00:01:29,267 --> 00:01:32,249
+motivations of characters, and the way the Torah
+
+32
+00:01:32,329 --> 00:01:35,769
+signals deeper spiritual realities through its choice of
+
+33
+00:01:35,862 --> 00:01:40,115
+words.Let's start at the very first words of
+
+34
+00:01:40,135 --> 00:01:43,635
+the portion: "And Jacob went out from Beersheba
+
+35
+00:01:43,735 --> 00:01:48,115
+and went toward Haran." Rashi asks a sharp
+
+36
+00:01:48,168 --> 00:01:48,675
+question.
+
+37
+00:01:48,895 --> 00:01:51,481
+Why does the Torah mention that Jacob left
+
+38
+00:01:51,534 --> 00:01:52,281
+Beersheba?
+
+39
+00:01:52,521 --> 00:01:55,081
+It could have simply said, "Jacob went to
+
+40
+00:01:55,141 --> 00:01:59,084
+Haran." Rashi answers that the Torah is teaching
+
+41
+00:01:59,137 --> 00:02:01,484
+us something profound about righteous people.
+
+42
+00:02:01,660 --> 00:02:05,164
+When a righteous person leaves a city, something
+
+43
+00:02:05,264 --> 00:02:06,124
+changes.
+
+44
+00:02:06,417 --> 00:02:08,604
+As long as a righteous person is in
+
+45
+00:02:08,744 --> 00:02:11,724
+a place, Rashi says, that person is the
+
+46
+00:02:11,820 --> 00:02:15,404
+city's glory, its splendor, and its beauty.
+
+47
+00:02:15,596 --> 00:02:19,404
+When they depart, those qualities depart with them.
+
+48
+00:02:19,644 --> 00:02:23,084
+The Torah mentions the leaving, not just the
+
+49
+00:02:23,155 --> 00:02:26,044
+arriving, because the absence of a good person
+
+50
+00:02:26,124 --> 00:02:28,444
+is felt as deeply as their presence.
+
+51
+00:02:28,817 --> 00:02:32,284
+It's a beautiful insight into how one individual
+
+52
+00:02:32,344 --> 00:02:36,419
+can shape the character of an entire community.Next,
+
+53
+00:02:36,459 --> 00:02:38,819
+let's look at Jacob's famous dream.
+
+54
+00:02:39,019 --> 00:02:42,259
+The Torah says that he "lighted upon the
+
+55
+00:02:42,339 --> 00:02:45,539
+place," using the Hebrew word vayifga.
+
+56
+00:02:45,939 --> 00:02:49,699
+Rashi notes that this is an unusual word.
+
+57
+00:02:49,832 --> 00:02:52,499
+It can mean to encounter or to reach
+
+58
+00:02:52,539 --> 00:02:54,259
+a place, as it does in the Book
+
+59
+00:02:54,312 --> 00:02:54,979
+of Joshua.
+
+60
+00:02:55,159 --> 00:02:57,539
+But our Rabbis also read it in the
+
+61
+00:02:57,619 --> 00:03:00,339
+sense of prayer, connecting it to a verse
+
+62
+00:03:00,392 --> 00:03:03,219
+in Jeremiah where the same root means to
+
+63
+00:03:03,299 --> 00:03:04,339
+intercede.
+
+64
+00:03:04,483 --> 00:03:07,619
+From this, Rashi tells us, we learn that
+
+65
+00:03:07,699 --> 00:03:10,899
+Jacob established the evening prayer service, what we
+
+66
+00:03:10,979 --> 00:03:12,419
+call Maariv.
+
+67
+00:03:12,599 --> 00:03:14,499
+But Rashi goes further.
+
+68
+00:03:14,712 --> 00:03:18,179
+He says the Torah deliberately chose this word
+
+69
+00:03:18,239 --> 00:03:20,819
+instead of the more standard word for prayer,
+
+70
+00:03:20,899 --> 00:03:24,579
+vayitpalel, to teach us something additional: that the
+
+71
+00:03:24,648 --> 00:03:29,379
+ground miraculously shrank beneath Jacob, shortening his journey.
+
+72
+00:03:29,592 --> 00:03:32,899
+So this one word does double duty, teaching
+
+73
+00:03:32,979 --> 00:03:35,299
+us both about the origin of evening prayer
+
+74
+00:03:35,419 --> 00:03:37,859
+and about a miracle that brought Jacob to
+
+75
+00:03:37,907 --> 00:03:39,379
+this sacred place.
+
+76
+00:03:39,672 --> 00:03:42,739
+It's a perfect example of how Rashi reads
+
+77
+00:03:42,806 --> 00:03:47,197
+every word as carrying multiple layers of meaning.Now
+
+78
+00:03:47,250 --> 00:03:48,957
+consider the stones.
+
+79
+00:03:49,037 --> 00:03:52,797
+Before going to sleep, Jacob takes stones, plural,
+
+80
+00:03:52,877 --> 00:03:55,197
+and arranges them around his head for protection
+
+81
+00:03:55,247 --> 00:03:56,557
+against wild animals.
+
+82
+00:03:56,777 --> 00:03:59,518
+But when he wakes up, the Torah says
+
+83
+00:03:59,571 --> 00:04:02,558
+he took "the stone," singular, from under his
+
+84
+00:04:02,622 --> 00:04:03,398
+head.
+
+85
+00:04:03,571 --> 00:04:06,718
+Rashi picks up on this discrepancy immediately.
+
+86
+00:04:06,931 --> 00:04:09,758
+He explains that the stones began quarreling with
+
+87
+00:04:09,818 --> 00:04:10,478
+one another.
+
+88
+00:04:10,638 --> 00:04:13,838
+Each one said, "Upon me let this righteous
+
+89
+00:04:13,938 --> 00:04:16,638
+man rest his head." So the Holy One
+
+90
+00:04:16,686 --> 00:04:18,798
+made them all into a single stone.
+
+91
+00:04:19,065 --> 00:04:22,398
+It's a vivid and almost whimsical image, but
+
+92
+00:04:22,425 --> 00:04:25,918
+it resolves a genuine textual inconsistency, and it
+
+93
+00:04:25,998 --> 00:04:28,878
+also suggests something about the unifying power of
+
+94
+00:04:28,958 --> 00:04:32,158
+holiness, that even competing elements can be brought
+
+95
+00:04:32,220 --> 00:04:36,312
+together in the presence of righteousness.Let's move to
+
+96
+00:04:36,352 --> 00:04:38,712
+one of the most emotionally rich moments in
+
+97
+00:04:38,732 --> 00:04:39,592
+the portion.
+
+98
+00:04:39,704 --> 00:04:42,392
+When Jacob meets Rachel at the well, the
+
+99
+00:04:42,432 --> 00:04:44,952
+Torah tells us he kissed her and then
+
+100
+00:04:45,059 --> 00:04:46,272
+he wept.
+
+101
+00:04:46,382 --> 00:04:47,672
+Why did he weep?
+
+102
+00:04:47,912 --> 00:04:50,552
+Rashi offers two explanations.
+
+103
+00:04:50,672 --> 00:04:54,872
+The first is deeply poignant: Jacob foresaw through
+
+104
+00:04:54,925 --> 00:04:57,752
+prophetic vision that Rachel would not be buried
+
+105
+00:04:57,816 --> 00:05:00,312
+alongside him in the Cave of Machpelah.
+
+106
+00:05:00,440 --> 00:05:03,432
+Even at the moment of their first meeting,
+
+107
+00:05:03,459 --> 00:05:05,752
+there is a shadow of future sorrow.
+
+108
+00:05:05,912 --> 00:05:08,872
+The second explanation is more immediate.
+
+109
+00:05:09,059 --> 00:05:12,472
+Jacob wept because he arrived empty-handed.
+
+110
+00:05:12,659 --> 00:05:15,912
+He remembered that when his grandfather Abraham's servant
+
+111
+00:05:15,992 --> 00:05:18,712
+Eliezer came to find a wife for Isaac,
+
+112
+00:05:18,765 --> 00:05:21,672
+he brought rings, bracelets, and all kinds of
+
+113
+00:05:21,752 --> 00:05:22,392
+gifts.
+
+114
+00:05:22,512 --> 00:05:24,712
+But Jacob had nothing.
+
+115
+00:05:24,872 --> 00:05:29,112
+Rashi then tells us why: Eliphaz, Esau's son,
+
+116
+00:05:29,212 --> 00:05:31,352
+had been sent by his father to kill
+
+117
+00:05:31,445 --> 00:05:32,072
+Jacob.
+
+118
+00:05:32,175 --> 00:05:36,152
+Having been raised in Isaac's righteous household, Eliphaz
+
+119
+00:05:36,198 --> 00:05:38,872
+couldn't bring himself to commit murder, but he
+
+120
+00:05:38,920 --> 00:05:41,752
+took all of Jacob's possessions, reasoning that a
+
+121
+00:05:41,832 --> 00:05:44,312
+poor man is considered as if dead.
+
+122
+00:05:44,456 --> 00:05:48,792
+This backstory, drawn from rabbinic tradition, transforms a
+
+123
+00:05:48,861 --> 00:05:51,672
+simple moment of tears into a window onto
+
+124
+00:05:51,739 --> 00:05:55,352
+Jacob's vulnerability and the lingering consequences of his
+
+125
+00:05:55,423 --> 00:05:59,738
+conflict with Esau.One more comment that reveals Rashi's
+
+126
+00:05:59,805 --> 00:06:01,338
+sensitivity to character.
+
+127
+00:06:01,498 --> 00:06:04,378
+When Jacob proposes to work seven years for
+
+128
+00:06:04,447 --> 00:06:08,387
+Rachel, the Torah records his careful language: "I
+
+129
+00:06:08,435 --> 00:06:11,027
+will serve you for Rachel, your daughter, the
+
+130
+00:06:11,077 --> 00:06:14,747
+younger one." Why so many qualifiers?
+
+131
+00:06:14,894 --> 00:06:17,787
+Rashi explains that Jacob knew Laban was a
+
+132
+00:06:17,827 --> 00:06:18,387
+deceiver.
+
+133
+00:06:18,520 --> 00:06:22,547
+By saying "Rachel," he guarded against Laban substituting
+
+134
+00:06:22,587 --> 00:06:23,427
+someone else.
+
+135
+00:06:23,614 --> 00:06:27,107
+By adding "your daughter," he prevented Laban from
+
+136
+00:06:27,160 --> 00:06:29,347
+claiming he meant some other Rachel.
+
+137
+00:06:29,560 --> 00:06:33,107
+By specifying "the younger one," he blocked Laban
+
+138
+00:06:33,155 --> 00:06:35,667
+from simply renaming Leah as Rachel.
+
+139
+00:06:35,847 --> 00:06:38,787
+And yet, Rashi notes with something close to
+
+140
+00:06:38,867 --> 00:06:42,547
+a sigh, despite all these precautions, Laban deceived
+
+141
+00:06:42,587 --> 00:06:43,427
+him anyway.
+
+142
+00:06:43,619 --> 00:06:46,947
+What makes this comment so striking is Rashi's
+
+143
+00:06:46,993 --> 00:06:49,427
+follow-up on the morning after the wedding, when
+
+144
+00:06:49,480 --> 00:06:51,347
+Jacob discovers Leah beside him.
+
+145
+00:06:51,587 --> 00:06:54,307
+How was such deception possible?
+
+146
+00:06:54,440 --> 00:06:57,667
+Rashi explains that Jacob had given Rachel secret
+
+147
+00:06:57,760 --> 00:07:00,067
+signs so they could identify each other.
+
+148
+00:07:00,187 --> 00:07:02,307
+But when Rachel saw that Leah was about
+
+149
+00:07:02,334 --> 00:07:05,347
+to be exposed and humiliated, she gave those
+
+150
+00:07:05,427 --> 00:07:06,627
+signs to her sister.
+
+151
+00:07:06,798 --> 00:07:10,067
+Rachel's act of compassion for Leah, even at
+
+152
+00:07:10,107 --> 00:07:12,227
+the cost of her own happiness, made the
+
+153
+00:07:12,299 --> 00:07:13,947
+deception possible.
+
+154
+00:07:14,067 --> 00:07:16,307
+It's one of the most moving moments in
+
+155
+00:07:16,367 --> 00:07:19,107
+all of rabbinic literature, and Rashi delivers it
+
+156
+00:07:19,139 --> 00:07:23,638
+with characteristic brevity.Finally, let's look at the naming
+
+157
+00:07:23,691 --> 00:07:24,598
+of Joseph.
+
+158
+00:07:24,790 --> 00:07:28,038
+When Rachel finally gives birth, she names him
+
+159
+00:07:28,118 --> 00:07:31,238
+Joseph, saying, "May God add to me another
+
+160
+00:07:31,358 --> 00:07:34,758
+son." Rashi notes that she prayed for only
+
+161
+00:07:34,838 --> 00:07:35,958
+one more son.
+
+162
+00:07:36,058 --> 00:07:37,398
+Why not more?
+
+163
+00:07:37,448 --> 00:07:40,998
+Because Rachel knew prophetically that Jacob was destined
+
+164
+00:07:41,025 --> 00:07:43,798
+to father exactly twelve tribes.
+
+165
+00:07:43,958 --> 00:07:46,998
+She calculated how many had already been born
+
+166
+00:07:47,098 --> 00:07:50,198
+and prayed specifically that the one remaining tribe
+
+167
+00:07:50,238 --> 00:07:51,558
+would come from her.
+
+168
+00:07:51,758 --> 00:07:54,838
+And Rashi adds another layer: it was only
+
+169
+00:07:54,891 --> 00:07:57,718
+after Joseph's birth that Jacob felt ready to
+
+170
+00:07:57,771 --> 00:08:00,998
+leave Laban and face Esau, because Joseph was
+
+171
+00:08:01,051 --> 00:08:03,478
+destined to be Esau's adversary.
+
+172
+00:08:03,745 --> 00:08:07,638
+Rashi quotes the prophet Obadiah: "The house of
+
+173
+00:08:07,731 --> 00:08:10,678
+Jacob shall be fire, the house of Joseph
+
+174
+00:08:10,718 --> 00:08:14,398
+a flame, and the house of Esau stubble."
+
+175
+00:08:14,534 --> 00:08:18,038
+Fire without a flame, Rashi says, cannot reach
+
+176
+00:08:18,138 --> 00:08:18,678
+far.
+
+177
+00:08:18,849 --> 00:08:22,038
+Joseph is the flame that gives Jacob's fire
+
+178
+00:08:22,098 --> 00:08:27,164
+its power.Stepping back, we can see several themes
+
+179
+00:08:27,204 --> 00:08:30,124
+running through Rashi's commentary on this portion.
+
+180
+00:08:30,257 --> 00:08:33,084
+There is a constant attention to the hidden
+
+181
+00:08:33,148 --> 00:08:38,044
+spiritual dimension behind ordinary events: a departure carries
+
+182
+00:08:38,113 --> 00:08:42,524
+weight, a word for arriving contains prayer, stones
+
+183
+00:08:42,631 --> 00:08:46,044
+argue, and tears at a well carry prophetic
+
+184
+00:08:46,137 --> 00:08:46,684
+grief.
+
+185
+00:08:47,004 --> 00:08:50,684
+Rashi also reveals the moral complexity of these
+
+186
+00:08:50,749 --> 00:08:51,484
+characters.
+
+187
+00:08:51,671 --> 00:08:54,604
+Jacob is both a man of deep faith
+
+188
+00:08:54,684 --> 00:08:56,924
+and a man who must navigate a world
+
+189
+00:08:56,977 --> 00:08:57,884
+of deception.
+
+190
+00:08:58,021 --> 00:09:02,204
+Rachel is both jealous and magnificently selfless.
+
+191
+00:09:02,380 --> 00:09:06,524
+Leah is both unloved and profoundly blessed.
+
+192
+00:09:06,817 --> 00:09:10,124
+Rashi refuses to flatten any of them into
+
+193
+00:09:10,193 --> 00:09:11,324
+simple figures.
+
+194
+00:09:11,484 --> 00:09:16,044
+And throughout, Rashi demonstrates his fundamental method: that
+
+195
+00:09:16,064 --> 00:09:19,248
+the Torah wastes not a single word, and
+
+196
+00:09:19,264 --> 00:09:22,048
+that apparent irregularities in the text are not
+
+197
+00:09:22,155 --> 00:09:26,368
+flaws but doors, invitations to look more deeply
+
+198
+00:09:26,428 --> 00:09:29,248
+and discover layers of meaning we might otherwise
+
+199
+00:09:29,280 --> 00:09:33,510
+have missed.Thank you so much for joining me
+
+200
+00:09:33,617 --> 00:09:35,670
+on Rashi in Brief this week.
+
+201
+00:09:35,790 --> 00:09:38,870
+May the portion of Vayetzei inspire you to
+
+202
+00:09:38,918 --> 00:09:40,950
+look a little more closely at the words
+
+203
+00:09:41,007 --> 00:09:43,990
+around you and discover the hidden depths waiting
+
+204
+00:09:44,070 --> 00:09:45,830
+just beneath the surface.
+
