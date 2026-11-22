@@ -1,0 +1,716 @@
+1
+00:00:00,000 --> 00:00:02,960
+Welcome to Rashi in Brief, the podcast where
+
+2
+00:00:03,008 --> 00:00:05,603
+each week we explore the Torah portion through
+
+3
+00:00:05,623 --> 00:00:08,883
+the eyes of Rashi, the great medieval commentator
+
+4
+00:00:08,936 --> 00:00:12,083
+whose genius for close reading continues to illuminate
+
+5
+00:00:12,123 --> 00:00:14,563
+the text nearly a thousand years after he
+
+6
+00:00:14,630 --> 00:00:15,283
+wrote.
+
+7
+00:00:15,443 --> 00:00:19,443
+This week we're looking at Parshat Vayishlach, which
+
+8
+00:00:19,500 --> 00:00:22,963
+covers Genesis chapter thirty-two verse four through chapter
+
+9
+00:00:23,009 --> 00:00:25,603
+thirty-six verse forty-three.
+
+10
+00:00:25,663 --> 00:00:28,163
+Let's dive in and see what Rashi notices
+
+11
+00:00:28,216 --> 00:00:34,807
+in this rich and dramatic portion.Parshat Vayishlach is
+
+12
+00:00:34,847 --> 00:00:36,967
+one of the most action-packed portions in the
+
+13
+00:00:37,036 --> 00:00:38,088
+entire Torah.
+
+14
+00:00:38,328 --> 00:00:40,808
+It opens with Jacob preparing to meet his
+
+15
+00:00:40,872 --> 00:00:44,728
+estranged brother Esau after decades apart, terrified that
+
+16
+00:00:44,808 --> 00:00:46,328
+Esau still wants to kill him.
+
+17
+00:00:46,568 --> 00:00:49,848
+The night before the encounter, Jacob wrestles with
+
+18
+00:00:49,888 --> 00:00:52,648
+a mysterious figure until dawn and receives a
+
+19
+00:00:52,708 --> 00:00:54,488
+new name: Israel.
+
+20
+00:00:54,708 --> 00:00:58,248
+The brothers then meet in an emotional reunion,
+
+21
+00:00:58,288 --> 00:01:00,488
+but tension lingers beneath the surface.
+
+22
+00:01:00,675 --> 00:01:04,648
+Later, Jacob's daughter Dinah is violated by Shechem,
+
+23
+00:01:04,688 --> 00:01:07,128
+and her brothers Simeon and Levi respond with
+
+24
+00:01:07,195 --> 00:01:08,728
+devastating violence.
+
+25
+00:01:08,948 --> 00:01:11,768
+The portion also records the death of Rachel
+
+26
+00:01:11,814 --> 00:01:15,448
+during childbirth and concludes with lengthy genealogies of
+
+27
+00:01:15,555 --> 00:01:16,808
+Esau's descendants.
+
+28
+00:01:17,235 --> 00:01:21,768
+Rashi, throughout this portion, is drawn to questions
+
+29
+00:01:21,795 --> 00:01:24,728
+of strategy, character, and the precise meaning of
+
+30
+00:01:24,821 --> 00:01:25,368
+words.
+
+31
+00:01:25,688 --> 00:01:29,608
+He pays close attention to Jacob's careful preparations,
+
+32
+00:01:29,635 --> 00:01:32,091
+to the specific details the Torah includes and
+
+33
+00:01:32,191 --> 00:01:34,571
+why, and to moments where the text seems
+
+34
+00:01:34,598 --> 00:01:36,411
+to say more or less than we might
+
+35
+00:01:36,502 --> 00:01:41,300
+expect.Let's start with one of Rashi's most famous
+
+36
+00:01:41,353 --> 00:01:42,740
+comments on this portion.
+
+37
+00:01:42,884 --> 00:01:45,941
+When Jacob prepares to meet Esau, the Torah
+
+38
+00:01:45,994 --> 00:01:48,821
+tells us in chapter thirty-two that he divided
+
+39
+00:01:48,881 --> 00:01:52,021
+his camp into two groups, and Rashi notes
+
+40
+00:01:52,085 --> 00:01:55,781
+that Jacob prepared himself in three ways: with
+
+41
+00:01:55,874 --> 00:01:59,781
+gifts to appease Esau, with prayer to God,
+
+42
+00:01:59,881 --> 00:02:01,781
+and with readiness for war.
+
+43
+00:02:02,001 --> 00:02:05,621
+The Torah actually describes all three of these
+
+44
+00:02:05,701 --> 00:02:08,661
+actions, but Rashi draws our attention to the
+
+45
+00:02:08,741 --> 00:02:12,261
+fact that Jacob's approach is a deliberate, multi-layered
+
+46
+00:02:12,332 --> 00:02:13,061
+strategy.
+
+47
+00:02:13,248 --> 00:02:15,781
+He doesn't rely on any single plan.
+
+48
+00:02:15,941 --> 00:02:18,821
+This comment has become a cornerstone of Jewish
+
+49
+00:02:18,874 --> 00:02:22,101
+thinking about how to face danger: you do
+
+50
+00:02:22,149 --> 00:02:25,301
+your practical work, you prepare for the worst,
+
+51
+00:02:25,381 --> 00:02:27,061
+and you turn to God.
+
+52
+00:02:27,354 --> 00:02:30,181
+Rashi is showing us that Jacob is not
+
+53
+00:02:30,245 --> 00:02:31,861
+just reacting emotionally.
+
+54
+00:02:32,021 --> 00:02:35,301
+He is thinking clearly under enormous pressure, and
+
+55
+00:02:35,321 --> 00:02:39,294
+the Torah presents his actions as a model.Next,
+
+56
+00:02:39,354 --> 00:02:42,334
+let's look at a surprising and detailed comment
+
+57
+00:02:42,401 --> 00:02:45,454
+about the gift Jacob sends ahead to Esau.
+
+58
+00:02:45,894 --> 00:02:48,589
+The Torah lists the animals in the gift
+
+59
+00:02:48,701 --> 00:02:54,509
+very precisely: two hundred she-goats and twenty he-goats,
+
+60
+00:02:54,569 --> 00:02:58,109
+two hundred ewes and twenty rams, and so
+
+61
+00:02:58,189 --> 00:03:01,389
+on through camels, cows, and donkeys.
+
+62
+00:03:01,709 --> 00:03:05,313
+Rashi asks why the Torah bothers with these
+
+63
+00:03:05,433 --> 00:03:06,913
+exact numbers.
+
+64
+00:03:07,113 --> 00:03:09,793
+His answer is remarkable.
+
+65
+00:03:09,980 --> 00:03:12,993
+He explains that the ratio of males to
+
+66
+00:03:13,083 --> 00:03:18,033
+females reflects the reproductive needs of each species:
+
+67
+00:03:18,113 --> 00:03:21,713
+ten females per male for goats and sheep,
+
+68
+00:03:21,777 --> 00:03:25,393
+four females per male for cattle, and two
+
+69
+00:03:25,473 --> 00:03:27,793
+females per male for donkeys.
+
+70
+00:03:27,993 --> 00:03:30,913
+But then Rashi goes further.
+
+71
+00:03:31,153 --> 00:03:34,593
+He connects these ratios to a rabbinic teaching
+
+72
+00:03:34,660 --> 00:03:38,353
+about the frequency of marital intimacy required of
+
+73
+00:03:38,424 --> 00:03:41,233
+husbands depending on their occupation.
+
+74
+00:03:41,453 --> 00:03:44,273
+Men of leisure are expected to be with
+
+75
+00:03:44,300 --> 00:03:48,673
+their wives daily, laborers twice a week, donkey
+
+76
+00:03:48,743 --> 00:03:52,673
+drivers once a week, camel drivers once in
+
+77
+00:03:52,742 --> 00:03:57,313
+thirty days, and sailors once in six months.
+
+78
+00:03:57,606 --> 00:04:01,793
+Rashi honestly admits he cannot show exactly how
+
+79
+00:04:01,813 --> 00:04:05,073
+the rabbis derived this from the verse, but
+
+80
+00:04:05,126 --> 00:04:08,593
+he offers his own reading: the principle is
+
+81
+00:04:08,625 --> 00:04:11,633
+that the more demanding one's work, the less
+
+82
+00:04:11,691 --> 00:04:14,513
+frequently one can fulfill this obligation.
+
+83
+00:04:14,693 --> 00:04:17,473
+The animals that are free from labor, like
+
+84
+00:04:17,553 --> 00:04:20,753
+goats and sheep, can mate more often, while
+
+85
+00:04:20,813 --> 00:04:23,953
+working animals like bulls and donkeys are given
+
+86
+00:04:24,033 --> 00:04:25,313
+fewer mates.
+
+87
+00:04:25,580 --> 00:04:29,473
+It's a fascinating moment where Rashi combines close
+
+88
+00:04:29,533 --> 00:04:32,913
+reading of a seemingly mundane detail with a
+
+89
+00:04:32,966 --> 00:04:38,562
+profound insight about human relationships and responsibility.Now let's
+
+90
+00:04:38,610 --> 00:04:40,482
+turn to one of the most difficult episodes
+
+91
+00:04:40,509 --> 00:04:43,042
+in the portion: the story of Dinah.
+
+92
+00:04:43,262 --> 00:04:46,804
+The Torah says in chapter thirty-four that Shechem,
+
+93
+00:04:46,824 --> 00:04:49,284
+the son of a local prince, took Dinah
+
+94
+00:04:49,324 --> 00:04:51,444
+and lay with her and afflicted her.
+
+95
+00:04:51,817 --> 00:04:55,284
+Rashi notices that the text uses two separate
+
+96
+00:04:55,351 --> 00:04:57,604
+verbs here, and he asks why both are
+
+97
+00:04:57,673 --> 00:04:58,244
+needed.
+
+98
+00:04:58,537 --> 00:05:00,965
+If the Torah already said he lay with
+
+99
+00:05:01,025 --> 00:05:03,125
+her, what does it add by saying he
+
+100
+00:05:03,197 --> 00:05:04,165
+afflicted her?
+
+101
+00:05:04,565 --> 00:05:08,325
+Rashi, drawing on the midrash in Genesis Rabbah,
+
+102
+00:05:08,396 --> 00:05:11,525
+explains that these describe two distinct acts.
+
+103
+00:05:11,685 --> 00:05:14,405
+The first describes a natural act, and the
+
+104
+00:05:14,474 --> 00:05:17,925
+second describes an unnatural one, an additional form
+
+105
+00:05:17,978 --> 00:05:18,885
+of violation.
+
+106
+00:05:19,232 --> 00:05:22,405
+Rashi's comment here is painful to read, but
+
+107
+00:05:22,432 --> 00:05:24,245
+it serves an important purpose.
+
+108
+00:05:24,512 --> 00:05:27,285
+By insisting on the meaning of each word,
+
+109
+00:05:27,338 --> 00:05:30,085
+Rashi refuses to let the text gloss over
+
+110
+00:05:30,185 --> 00:05:31,205
+Dinah's suffering.
+
+111
+00:05:31,385 --> 00:05:34,966
+The Torah chose two different verbs deliberately, and
+
+112
+00:05:35,019 --> 00:05:37,446
+Rashi makes sure we understand the full weight
+
+113
+00:05:37,473 --> 00:05:38,486
+of what happened to her.
+
+114
+00:05:38,710 --> 00:05:41,766
+This matters because later in the story, when
+
+115
+00:05:41,846 --> 00:05:44,966
+Simeon and Levi take violent revenge, the reader
+
+116
+00:05:45,014 --> 00:05:47,366
+must grapple with the severity of the original
+
+117
+00:05:47,446 --> 00:05:47,926
+crime.
+
+118
+00:05:48,273 --> 00:05:53,183
+Rashi's close reading ensures we don't minimize it.Another
+
+119
+00:05:53,245 --> 00:05:55,743
+striking comment comes when Jacob wrestles with the
+
+120
+00:05:55,801 --> 00:05:58,063
+mysterious figure at the Jabbok River.
+
+121
+00:05:58,263 --> 00:06:00,623
+The Torah says the figure saw that he
+
+122
+00:06:00,650 --> 00:06:03,343
+could not prevail against Jacob, so he touched
+
+123
+00:06:03,363 --> 00:06:05,903
+the socket of Jacob's hip, and Jacob's hip
+
+124
+00:06:05,943 --> 00:06:07,023
+was dislocated.
+
+125
+00:06:07,316 --> 00:06:10,543
+Rashi explains that the figure was Esau's guardian
+
+126
+00:06:10,636 --> 00:06:13,503
+angel, and that by injuring Jacob's hip, he
+
+127
+00:06:13,543 --> 00:06:16,063
+was striking at the source of Jacob's descendants,
+
+128
+00:06:16,163 --> 00:06:19,023
+his ability to produce future generations.
+
+129
+00:06:19,316 --> 00:06:21,983
+Rashi sees this not merely as a physical
+
+130
+00:06:22,054 --> 00:06:24,863
+struggle but as a spiritual battle with cosmic
+
+131
+00:06:24,931 --> 00:06:25,903
+implications.
+
+132
+00:06:26,063 --> 00:06:28,543
+The angel of Esau is trying to undermine
+
+133
+00:06:28,610 --> 00:06:31,663
+Jacob's legacy, and though he inflicts a wound,
+
+134
+00:06:31,716 --> 00:06:33,503
+he ultimately cannot prevail.
+
+135
+00:06:33,716 --> 00:06:37,823
+Jacob emerges limping but victorious, and his new
+
+136
+00:06:37,887 --> 00:06:40,543
+name, Israel, meaning one who has struggled with
+
+137
+00:06:40,612 --> 00:06:43,423
+divine beings and prevailed, becomes the name of
+
+138
+00:06:43,476 --> 00:06:48,130
+an entire people.Finally, consider Rashi's comment on the
+
+139
+00:06:48,199 --> 00:06:51,889
+moment Jacob and Esau actually meet.
+
+140
+00:06:51,890 --> 00:06:54,776
+The Torah says Esau ran to greet Jacob,
+
+141
+00:06:54,829 --> 00:06:57,256
+embraced him, fell on his neck, and kissed
+
+142
+00:06:57,316 --> 00:06:58,856
+him, and they wept.
+
+143
+00:06:59,229 --> 00:07:02,696
+Rashi famously cites a tradition that the word
+
+144
+00:07:02,736 --> 00:07:05,336
+for kissed has dots above each letter in
+
+145
+00:07:05,356 --> 00:07:06,296
+the Torah scroll.
+
+146
+00:07:06,520 --> 00:07:09,816
+Some say this indicates Esau's kiss was not
+
+147
+00:07:09,896 --> 00:07:13,336
+sincere, while Rabbi Shimon bar Yochai says it
+
+148
+00:07:13,389 --> 00:07:17,096
+is a well-known principle that Esau hates Jacob,
+
+149
+00:07:17,176 --> 00:07:20,216
+but at that particular moment, his compassion was
+
+150
+00:07:20,280 --> 00:07:23,656
+genuinely stirred and he kissed him wholeheartedly.
+
+151
+00:07:24,029 --> 00:07:28,376
+Rashi presents both possibilities without fully resolving the
+
+152
+00:07:28,436 --> 00:07:31,336
+tension, which is itself a teaching.
+
+153
+00:07:31,556 --> 00:07:35,256
+The relationship between these brothers, and the nations
+
+154
+00:07:35,288 --> 00:07:38,136
+they represent, is genuinely ambiguous.
+
+155
+00:07:38,296 --> 00:07:42,536
+Moments of real warmth exist alongside deep and
+
+156
+00:07:42,607 --> 00:07:47,903
+enduring hostility.Stepping back, we can see several themes
+
+157
+00:07:47,943 --> 00:07:50,703
+running through Rashi's commentary on Vayishlach.
+
+158
+00:07:50,963 --> 00:07:53,983
+One is the power of careful preparation.
+
+159
+00:07:54,170 --> 00:07:58,303
+Jacob's three-part strategy for meeting Esau reflects a
+
+160
+00:07:58,359 --> 00:08:01,423
+worldview that combines human effort with faith in
+
+161
+00:08:01,523 --> 00:08:01,903
+God.
+
+162
+00:08:02,063 --> 00:08:06,391
+Another theme is Rashi's insistence that every detail
+
+163
+00:08:06,409 --> 00:08:08,630
+in the Torah matters, even the number of
+
+164
+00:08:08,697 --> 00:08:09,910
+goats in a gift.
+
+165
+00:08:10,070 --> 00:08:13,270
+When Rashi draws life lessons about marriage from
+
+166
+00:08:13,310 --> 00:08:16,070
+a list of livestock, he's demonstrating his core
+
+167
+00:08:16,139 --> 00:08:19,190
+belief that the Torah speaks to every dimension
+
+168
+00:08:19,217 --> 00:08:20,630
+of human experience.
+
+169
+00:08:20,780 --> 00:08:24,390
+Perhaps most importantly, Rashi shows us that the
+
+170
+00:08:24,470 --> 00:08:27,753
+Torah does not shy away from complexity.
+
+171
+00:08:27,823 --> 00:08:30,793
+Whether it's the ambiguity of Esau's kiss or
+
+172
+00:08:30,833 --> 00:08:33,513
+the horror of what happened to Dinah, Rashi
+
+173
+00:08:33,566 --> 00:08:36,793
+leans into difficult texts rather than smoothing them
+
+174
+00:08:36,873 --> 00:08:37,273
+over.
+
+175
+00:08:37,513 --> 00:08:40,793
+His commentary trusts us to sit with discomfort
+
+176
+00:08:40,853 --> 00:08:45,208
+and think deeply.Thank you so much for joining
+
+177
+00:08:45,261 --> 00:08:47,368
+me for this week's Rashi in Brief.
+
+178
+00:08:47,568 --> 00:08:49,848
+Wishing you a week of deep learning and
+
+179
+00:08:49,906 --> 00:08:52,888
+meaningful reflection, and I'll see you next time.
+

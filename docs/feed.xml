@@ -16,6 +16,16 @@
     <itunes:category text="Religion &amp; Spirituality" />
     <itunes:explicit>clean</itunes:explicit>
     <item>
+      <title>Vayishlach — 2026-11-22</title>
+      <description>This week's Torah portion is Vayishlach (Genesis 32:4-36:43). A 10-minute exploration of Rashi's commentary on the key passages.</description>
+      <pubDate>Sun, 22 Nov 2026 16:53:00 +0000</pubDate>
+      <guid>https://dviner.github.io/rashi_commentary/episodes/2026-11-22.mp3</guid>
+      <enclosure url="https://dviner.github.io/rashi_commentary/episodes/2026-11-22.mp3" length="4261319" type="audio/mpeg" />
+      <itunes:duration>00:08:52</itunes:duration>
+      <itunes:explicit>clean</itunes:explicit>
+      <podcast:transcript url="https://dviner.github.io/rashi_commentary/episodes/2026-11-22.srt" type="application/x-subrip" rel="captions" />
+    </item>
+    <item>
       <title>Vayetzei — 2026-11-15</title>
       <description>This week's Torah portion is Vayetzei (Genesis 28:10-32:3). A 10-minute exploration of Rashi's commentary on the key passages.</description>
       <pubDate>Sun, 15 Nov 2026 16:03:26 +0000</pubDate>
