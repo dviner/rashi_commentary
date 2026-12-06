@@ -1,0 +1,676 @@
+1
+00:00:00,000 --> 00:00:03,280
+Welcome to Rashi in Brief, your weekly journey
+
+2
+00:00:03,310 --> 00:00:06,001
+through the Torah portion with the great commentator
+
+3
+00:00:06,081 --> 00:00:07,761
+Rashi as our guide.
+
+4
+00:00:07,921 --> 00:00:11,201
+This week we're looking at Parshat Miketz, which
+
+5
+00:00:11,254 --> 00:00:13,441
+picks up one of the most dramatic stories
+
+6
+00:00:13,521 --> 00:00:16,961
+in all of Genesis, and Rashi, as always,
+
+7
+00:00:17,014 --> 00:00:19,681
+is right there in the details, noticing things
+
+8
+00:00:19,734 --> 00:00:22,001
+we might easily miss and pulling back the
+
+9
+00:00:22,061 --> 00:00:24,401
+curtain on what the text is really telling
+
+10
+00:00:24,508 --> 00:00:30,497
+us.Parshat Miketz begins with Pharaoh's famous dreams —
+
+11
+00:00:30,537 --> 00:00:33,217
+the seven fat cows swallowed by seven lean
+
+12
+00:00:33,313 --> 00:00:36,417
+cows, the seven plump ears of grain consumed
+
+13
+00:00:36,470 --> 00:00:38,977
+by seven thin ones — and no one
+
+14
+00:00:39,030 --> 00:00:40,897
+in Egypt can interpret them.
+
+15
+00:00:40,993 --> 00:00:44,417
+That is, until the royal cupbearer finally remembers
+
+16
+00:00:44,457 --> 00:00:47,457
+a young Hebrew prisoner named Joseph who once
+
+17
+00:00:47,504 --> 00:00:50,577
+interpreted his dream with perfect accuracy.
+
+18
+00:00:50,680 --> 00:00:53,457
+Joseph is rushed from the dungeon, brought before
+
+19
+00:00:53,537 --> 00:00:56,257
+Pharaoh, and not only explains the dreams as
+
+20
+00:00:56,337 --> 00:00:58,977
+a prophecy of seven years of plenty followed
+
+21
+00:00:59,030 --> 00:01:01,617
+by seven years of famine, but also proposes
+
+22
+00:01:01,657 --> 00:01:03,617
+a plan to save Egypt.
+
+23
+00:01:03,830 --> 00:01:06,977
+Pharaoh is so impressed that he elevates Joseph
+
+24
+00:01:07,030 --> 00:01:09,777
+to viceroy of all Egypt, gives him an
+
+25
+00:01:09,839 --> 00:01:12,417
+Egyptian name, and marries him to a woman
+
+26
+00:01:12,470 --> 00:01:14,977
+named Asenath, the daughter of a man called
+
+27
+00:01:15,057 --> 00:01:17,297
+Potiphera, priest of On.
+
+28
+00:01:17,397 --> 00:01:20,177
+The portion then follows the famine's spread, the
+
+29
+00:01:20,237 --> 00:01:22,657
+arrival of Joseph's brothers in Egypt to buy
+
+30
+00:01:22,737 --> 00:01:26,177
+grain, and the elaborate test Joseph devises before
+
+31
+00:01:26,225 --> 00:01:29,217
+revealing himself — planting his silver goblet in
+
+32
+00:01:29,288 --> 00:01:30,657
+Benjamin's sack.
+
+33
+00:01:30,924 --> 00:01:34,497
+Rashi, throughout this portion, tends to zero in
+
+34
+00:01:34,577 --> 00:01:38,497
+on unusual names, repeated phrases, subtle shifts in
+
+35
+00:01:38,568 --> 00:01:41,378
+language, and moments where the Torah seems to
+
+36
+00:01:41,428 --> 00:01:46,505
+include details that cry out for explanation.Let me
+
+37
+00:01:46,569 --> 00:01:49,785
+walk you through several of Rashi's most striking
+
+38
+00:01:49,838 --> 00:01:52,825
+comments on this portion, starting with one that
+
+39
+00:01:52,905 --> 00:01:54,185
+may surprise you.
+
+40
+00:01:54,329 --> 00:01:57,628
+When Joseph is elevated to power, the Torah
+
+41
+00:01:57,681 --> 00:02:00,908
+tells us that Pharaoh gave him Asenath, daughter
+
+42
+00:02:00,961 --> 00:02:03,948
+of Potiphera, priest of On, as a wife.
+
+43
+00:02:04,148 --> 00:02:07,948
+Now, if that name Potiphera sounds familiar, it
+
+44
+00:02:08,005 --> 00:02:08,428
+should.
+
+45
+00:02:08,604 --> 00:02:12,988
+Back in Genesis chapter 39, we met Potiphar,
+
+46
+00:02:13,008 --> 00:02:15,708
+the Egyptian officer who purchased Joseph as a
+
+47
+00:02:15,828 --> 00:02:18,988
+slave — the same Potiphar whose wife tried
+
+48
+00:02:19,041 --> 00:02:22,268
+to seduce Joseph and then falsely accused him.
+
+49
+00:02:22,588 --> 00:02:28,108
+Rashi makes a remarkable identification: Potiphera and Potiphar
+
+50
+00:02:28,228 --> 00:02:31,748
+are, he says, one and the same person.
+
+51
+00:02:31,838 --> 00:02:35,228
+The name changed because the word "phera" suggests
+
+52
+00:02:35,281 --> 00:02:38,908
+being disturbed or cut, and Rashi, drawing on
+
+53
+00:02:38,928 --> 00:02:42,988
+the Talmud in Tractate Sotah, explains that Potiphar
+
+54
+00:02:43,048 --> 00:02:46,668
+was physically altered — made naturally unable to
+
+55
+00:02:46,721 --> 00:02:48,988
+function in a certain way — because he
+
+56
+00:02:49,028 --> 00:02:52,588
+had originally acquired Joseph for immoral purposes.
+
+57
+00:02:52,764 --> 00:02:56,348
+This is a stunning comment on multiple levels.
+
+58
+00:02:56,508 --> 00:02:59,231
+It tells us that the Torah sometimes uses
+
+59
+00:02:59,295 --> 00:03:02,351
+name changes to encode moral information.
+
+60
+00:03:02,591 --> 00:03:05,551
+It also means that Joseph ended up marrying
+
+61
+00:03:05,571 --> 00:03:08,351
+the daughter of his former master, the very
+
+62
+00:03:08,415 --> 00:03:11,231
+household where he had suffered so terribly.
+
+63
+00:03:11,391 --> 00:03:15,311
+And it suggests that divine justice operated quietly
+
+64
+00:03:15,380 --> 00:03:18,991
+behind the scenes, measure for measure, long before
+
+65
+00:03:19,094 --> 00:03:23,134
+Joseph ever stood before Pharaoh.Now let's look at
+
+66
+00:03:23,154 --> 00:03:25,934
+the moment Joseph first speaks to Pharaoh.
+
+67
+00:03:26,110 --> 00:03:29,054
+When Pharaoh tells Joseph he has heard that
+
+68
+00:03:29,123 --> 00:03:33,054
+Joseph can interpret dreams, Joseph responds, "It is
+
+69
+00:03:33,094 --> 00:03:35,534
+not me — God will give Pharaoh an
+
+70
+00:03:35,591 --> 00:03:39,774
+answer of peace." Rashi notices something important in
+
+71
+00:03:39,806 --> 00:03:40,654
+this response.
+
+72
+00:03:40,814 --> 00:03:45,054
+Joseph immediately deflects credit away from himself and
+
+73
+00:03:45,123 --> 00:03:46,094
+toward God.
+
+74
+00:03:46,334 --> 00:03:48,574
+Why does Rashi highlight this?
+
+75
+00:03:48,664 --> 00:03:51,614
+Because it stands in sharp contrast to how
+
+76
+00:03:51,654 --> 00:03:54,414
+the Egyptian magicians and wise men approached the
+
+77
+00:03:54,483 --> 00:03:55,054
+dreams.
+
+78
+00:03:55,230 --> 00:03:58,734
+They relied on their own cleverness and failed.
+
+79
+00:03:58,905 --> 00:04:03,054
+Joseph's very first words establish that true wisdom
+
+80
+00:04:03,121 --> 00:04:05,854
+comes from a source beyond human intellect.
+
+81
+00:04:06,227 --> 00:04:09,214
+Rashi wants us to see that Joseph's rise
+
+82
+00:04:09,241 --> 00:04:11,374
+to power was not simply a matter of
+
+83
+00:04:11,481 --> 00:04:14,734
+skill — it was rooted in humility and
+
+84
+00:04:14,787 --> 00:04:19,040
+in his relationship with the divine.Another fascinating comment
+
+85
+00:04:19,093 --> 00:04:21,448
+comes when the Torah describes the seven years
+
+86
+00:04:21,475 --> 00:04:22,408
+of plenty.
+
+87
+00:04:22,548 --> 00:04:25,208
+The text says the land produced during those
+
+88
+00:04:25,288 --> 00:04:29,328
+years "by handfuls" — an unusually vivid phrase.
+
+89
+00:04:29,501 --> 00:04:33,848
+Rashi explains that this language emphasizes abundance so
+
+90
+00:04:33,905 --> 00:04:36,968
+extraordinary it was almost beyond what the storehouses
+
+91
+00:04:36,995 --> 00:04:38,008
+could contain.
+
+92
+00:04:38,208 --> 00:04:42,008
+But Rashi also notes a subtle detail: the
+
+93
+00:04:42,048 --> 00:04:44,650
+Torah then says that Joseph gathered all the
+
+94
+00:04:44,714 --> 00:04:47,450
+food of those seven years and stored grain
+
+95
+00:04:47,530 --> 00:04:50,170
+in each city from the fields surrounding it.
+
+96
+00:04:50,390 --> 00:04:53,370
+Why mention that the grain was stored locally?
+
+97
+00:04:53,637 --> 00:04:56,650
+Rashi explains that this was a practical measure
+
+98
+00:04:56,930 --> 00:04:59,370
+— each region's soil was stored with its
+
+99
+00:04:59,430 --> 00:05:01,850
+own grain, because the local earth would help
+
+100
+00:05:01,894 --> 00:05:04,490
+preserve the grain and prevent it from rotting.
+
+101
+00:05:04,666 --> 00:05:07,450
+Here we see Rashi at his most practical
+
+102
+00:05:07,490 --> 00:05:10,730
+and grounded, showing us that Joseph's genius was
+
+103
+00:05:10,790 --> 00:05:14,250
+not just visionary but deeply attentive to real-world
+
+104
+00:05:14,330 --> 00:05:18,296
+logistics.When Joseph's brothers arrive in Egypt and bow
+
+105
+00:05:18,353 --> 00:05:21,020
+before him, the Torah tells us that Joseph
+
+106
+00:05:21,078 --> 00:05:24,300
+recognized his brothers but they did not recognize
+
+107
+00:05:24,380 --> 00:05:24,780
+him.
+
+108
+00:05:25,073 --> 00:05:28,860
+Rashi addresses the obvious question: why didn't they
+
+109
+00:05:28,916 --> 00:05:29,740
+recognize him?
+
+110
+00:05:29,960 --> 00:05:32,700
+His answer is elegantly simple.
+
+111
+00:05:32,812 --> 00:05:35,740
+When Joseph left them, he had no beard.
+
+112
+00:05:35,860 --> 00:05:36,860
+Now he did.
+
+113
+00:05:36,980 --> 00:05:40,700
+Meanwhile, Joseph recognized them because when he had
+
+114
+00:05:40,764 --> 00:05:43,580
+last seen them, they were already fully bearded
+
+115
+00:05:43,660 --> 00:05:44,060
+men.
+
+116
+00:05:44,236 --> 00:05:48,060
+This tiny detail does so much narrative work.
+
+117
+00:05:48,247 --> 00:05:50,940
+It explains a plot point that might otherwise
+
+118
+00:05:50,988 --> 00:05:54,140
+feel contrived, and it also underscores the passage
+
+119
+00:05:54,167 --> 00:05:56,540
+of time — Joseph is no longer the
+
+120
+00:05:56,602 --> 00:05:58,460
+teenager they threw into a pit.
+
+121
+00:05:58,673 --> 00:06:01,900
+He has become someone entirely new, and the
+
+122
+00:06:01,962 --> 00:06:04,460
+disguise is not a costume but the natural
+
+123
+00:06:04,524 --> 00:06:09,490
+transformation of years.Finally, consider the moment when Joseph
+
+124
+00:06:09,550 --> 00:06:11,810
+accuses his brothers of being spies.
+
+125
+00:06:11,910 --> 00:06:15,013
+The Torah records that Joseph spoke harshly to
+
+126
+00:06:15,061 --> 00:06:15,493
+them.
+
+127
+00:06:15,680 --> 00:06:18,453
+Rashi picks up on this harsh language and
+
+128
+00:06:18,515 --> 00:06:21,493
+explains that Joseph was deliberately testing them.
+
+129
+00:06:21,633 --> 00:06:24,613
+But Rashi also notices that the brothers, in
+
+130
+00:06:24,661 --> 00:06:28,613
+defending themselves, say something revealing: "We are twelve
+
+131
+00:06:28,666 --> 00:06:31,013
+brothers, sons of one man in the land
+
+132
+00:06:31,040 --> 00:06:33,973
+of Canaan, and behold, the youngest is today
+
+133
+00:06:34,005 --> 00:06:36,613
+with our father, and one is no more."
+
+134
+00:06:36,880 --> 00:06:40,213
+Rashi points out that despite everything, the brothers
+
+135
+00:06:40,266 --> 00:06:43,613
+still mention Joseph — "one is no more"
+
+136
+00:06:43,753 --> 00:06:45,253
+— showing that he was still on their
+
+137
+00:06:45,333 --> 00:06:47,653
+minds and perhaps on their conscience.
+
+138
+00:06:47,765 --> 00:06:50,293
+This is Rashi reading the psychology of the
+
+139
+00:06:50,389 --> 00:06:53,893
+text with extraordinary sensitivity, showing us that the
+
+140
+00:06:53,946 --> 00:06:56,133
+brothers had not simply moved on from what
+
+141
+00:06:56,165 --> 00:06:56,853
+they had done.
+
+142
+00:06:56,973 --> 00:07:00,373
+The guilt lingered, shaping even how they described
+
+143
+00:07:00,400 --> 00:07:04,700
+their family to a stranger.Stepping back from these
+
+144
+00:07:04,758 --> 00:07:08,060
+individual comments, what emerges is a portrait of
+
+145
+00:07:08,140 --> 00:07:10,940
+Rashi as a reader who trusts every detail
+
+146
+00:07:10,993 --> 00:07:11,983
+in the Torah.
+
+147
+00:07:12,103 --> 00:07:15,823
+Nothing is accidental — not a name change,
+
+148
+00:07:15,863 --> 00:07:18,383
+not a word choice, not a description of
+
+149
+00:07:18,443 --> 00:07:20,223
+how grain was stored.
+
+150
+00:07:20,337 --> 00:07:24,303
+Across this portion, Rashi consistently draws our attention
+
+151
+00:07:24,330 --> 00:07:27,423
+to divine providence operating beneath the surface of
+
+152
+00:07:27,476 --> 00:07:28,623
+human events.
+
+153
+00:07:28,737 --> 00:07:32,543
+Joseph's rise, the brothers' guilt, even the physical
+
+154
+00:07:32,602 --> 00:07:36,223
+transformation that made Joseph unrecognizable — all of
+
+155
+00:07:36,263 --> 00:07:38,543
+these are threads in a larger tapestry of
+
+156
+00:07:38,623 --> 00:07:41,743
+justice, repentance, and redemption.
+
+157
+00:07:42,036 --> 00:07:45,106
+Rashi also shows us that the Torah's characters
+
+158
+00:07:45,146 --> 00:07:47,266
+are psychologically complex.
+
+159
+00:07:47,380 --> 00:07:51,026
+Joseph is humble before Pharaoh but strategic with
+
+160
+00:07:51,046 --> 00:07:51,746
+his brothers.
+
+161
+00:07:51,886 --> 00:07:54,306
+The brothers carry their guilt even as they
+
+162
+00:07:54,386 --> 00:07:57,266
+go about the practical business of buying food.
+
+163
+00:07:57,466 --> 00:08:00,386
+For Rashi, close reading is not just an
+
+164
+00:08:00,441 --> 00:08:04,106
+intellectual exercise — it is a spiritual practice,
+
+165
+00:08:04,206 --> 00:08:06,146
+a way of listening for the voice within
+
+166
+00:08:06,166 --> 00:08:10,315
+the text.Thank you so much for joining me
+
+167
+00:08:10,395 --> 00:08:12,395
+on Rashi in Brief this week.
+
+168
+00:08:12,608 --> 00:08:16,235
+Shabbat Shalom, and I look forward to learning
+
+169
+00:08:16,267 --> 00:08:17,755
+with you again next week.
+
