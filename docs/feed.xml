@@ -16,6 +16,16 @@
     <itunes:category text="Religion &amp; Spirituality" />
     <itunes:explicit>clean</itunes:explicit>
     <item>
+      <title>Vayechi — 2026-12-20</title>
+      <description>This week's Torah portion is Vayechi (Genesis 47:28-50:26). A 10-minute exploration of Rashi's commentary on the key passages.</description>
+      <pubDate>Sun, 20 Dec 2026 15:02:39 +0000</pubDate>
+      <guid>https://dviner.github.io/rashi_commentary/episodes/2026-12-20.mp3</guid>
+      <enclosure url="https://dviner.github.io/rashi_commentary/episodes/2026-12-20.mp3" length="3456539" type="audio/mpeg" />
+      <itunes:duration>00:07:12</itunes:duration>
+      <itunes:explicit>clean</itunes:explicit>
+      <podcast:transcript url="https://dviner.github.io/rashi_commentary/episodes/2026-12-20.srt" type="application/x-subrip" rel="captions" />
+    </item>
+    <item>
       <title>Vayigash — 2026-12-14</title>
       <description>This week's Torah portion is Vayigash (Genesis 44:18-47:27). A 10-minute exploration of Rashi's commentary on the key passages.</description>
       <pubDate>Mon, 14 Dec 2026 00:30:36 +0000</pubDate>

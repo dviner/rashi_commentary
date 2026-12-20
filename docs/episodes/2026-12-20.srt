@@ -1,0 +1,544 @@
+1
+00:00:00,000 --> 00:00:02,720
+Welcome to Rashi in Brief, where each week
+
+2
+00:00:02,773 --> 00:00:05,126
+we explore the Torah portion through the eyes
+
+3
+00:00:05,179 --> 00:00:08,806
+of Rashi, the great medieval commentator whose brilliance
+
+4
+00:00:08,886 --> 00:00:11,206
+lies in asking the questions you didn't know
+
+5
+00:00:11,266 --> 00:00:14,966
+you had, and answering them with striking precision.
+
+6
+00:00:15,110 --> 00:00:19,206
+This week we're looking at Parshat Vayechi, the
+
+7
+00:00:19,259 --> 00:00:21,846
+final portion in the book of Genesis, and
+
+8
+00:00:21,926 --> 00:00:25,446
+as always, Rashi has some fascinating insights waiting
+
+9
+00:00:25,506 --> 00:00:30,737
+for us.Vayechi means "and he lived," which is
+
+10
+00:00:30,877 --> 00:00:32,737
+a poignant name for a portion that is
+
+11
+00:00:32,807 --> 00:00:35,137
+largely about death and endings.
+
+12
+00:00:35,297 --> 00:00:38,497
+This is the portion where Jacob, now elderly
+
+13
+00:00:38,537 --> 00:00:41,297
+and living in Egypt, prepares for his death.
+
+14
+00:00:41,537 --> 00:00:45,617
+He blesses Joseph's two sons, Ephraim and Menashe,
+
+15
+00:00:45,637 --> 00:00:47,857
+and then gathers all twelve of his sons
+
+16
+00:00:47,910 --> 00:00:49,857
+to deliver his final words to each of
+
+17
+00:00:49,905 --> 00:00:53,377
+them, words that are part blessing, part prophecy,
+
+18
+00:00:53,417 --> 00:00:56,177
+and part unflinching assessment of character.
+
+19
+00:00:56,350 --> 00:00:59,697
+Jacob then dies, is mourned, and is taken
+
+20
+00:00:59,745 --> 00:01:01,937
+back to the land of Canaan for burial.
+
+21
+00:01:02,097 --> 00:01:05,057
+Joseph reassures his brothers that he bears them
+
+22
+00:01:05,164 --> 00:01:08,497
+no grudge, and eventually Joseph himself dies at
+
+23
+00:01:08,517 --> 00:01:10,497
+the end of the portion, closing out the
+
+24
+00:01:10,577 --> 00:01:12,337
+entire book of Genesis.
+
+25
+00:01:12,529 --> 00:01:16,497
+What makes Rashi's commentary especially compelling here is
+
+26
+00:01:16,517 --> 00:01:19,137
+his attention to the precise language of Jacob's
+
+27
+00:01:19,185 --> 00:01:22,177
+blessings and rebukes, those moments where a single
+
+28
+00:01:22,267 --> 00:01:26,177
+unusual word or phrase carries enormous weight, revealing
+
+29
+00:01:26,217 --> 00:01:29,537
+something about a son's character, destiny, or lost
+
+30
+00:01:29,601 --> 00:01:34,746
+potential.Let's begin with a seemingly simple verse.
+
+31
+00:01:34,858 --> 00:01:37,628
+When Jacob falls ill, the Torah tells us
+
+32
+00:01:37,660 --> 00:01:40,508
+that Joseph took his two sons, Ephraim and
+
+33
+00:01:40,568 --> 00:01:42,908
+Menashe, with him to visit his father.
+
+34
+00:01:43,228 --> 00:01:47,068
+Rashi asks a natural question: why does the
+
+35
+00:01:47,108 --> 00:01:49,631
+Torah bother to mention that Joseph brought his
+
+36
+00:01:49,711 --> 00:01:50,511
+sons along?
+
+37
+00:01:50,884 --> 00:01:54,431
+Rashi's answer is elegant and practical.
+
+38
+00:01:54,591 --> 00:01:57,551
+Joseph brought them so that Jacob could bless
+
+39
+00:01:57,583 --> 00:01:58,751
+them before his death.
+
+40
+00:01:58,927 --> 00:02:01,951
+This tells us something important about how the
+
+41
+00:02:02,004 --> 00:02:05,231
+biblical characters understood the gravity of a deathbed
+
+42
+00:02:05,293 --> 00:02:05,951
+blessing.
+
+43
+00:02:06,218 --> 00:02:08,271
+It wasn't an afterthought.
+
+44
+00:02:08,420 --> 00:02:11,311
+Joseph deliberately arranged for his sons to be
+
+45
+00:02:11,391 --> 00:02:14,351
+present because he understood that his father's final
+
+46
+00:02:14,431 --> 00:02:17,471
+words would carry prophetic and spiritual power.
+
+47
+00:02:17,844 --> 00:02:22,111
+It also reveals Joseph's intentionality as a father,
+
+48
+00:02:22,164 --> 00:02:24,431
+ensuring that his children would be connected to
+
+49
+00:02:24,458 --> 00:02:28,101
+their grandfather's legacy.Now let's turn to one of
+
+50
+00:02:28,121 --> 00:02:31,541
+the most dramatic moments in the portion: Jacob's
+
+51
+00:02:31,608 --> 00:02:34,021
+words to Reuben, his firstborn.
+
+52
+00:02:34,194 --> 00:02:38,341
+Jacob says to Reuben, "You are my firstborn,
+
+53
+00:02:38,394 --> 00:02:41,061
+my might, and the beginning of my vigor."
+
+54
+00:02:41,241 --> 00:02:45,061
+The Hebrew word here is "oni," and Rashi
+
+55
+00:02:45,118 --> 00:02:46,101
+zeroes in on it.
+
+56
+00:02:46,261 --> 00:02:49,941
+What does "the beginning of my vigor" mean?
+
+57
+00:02:50,181 --> 00:02:53,941
+Rashi explains, drawing on a midrash from Genesis
+
+58
+00:02:53,981 --> 00:02:57,221
+Rabbah, that Reuben was conceived from Jacob's very
+
+59
+00:02:57,328 --> 00:03:01,141
+first seminal emission, that Jacob had never before
+
+60
+00:03:01,201 --> 00:03:02,421
+experienced one.
+
+61
+00:03:02,581 --> 00:03:06,341
+This is a remarkable and deeply personal claim.
+
+62
+00:03:06,474 --> 00:03:10,901
+It underscores just how extraordinary Jacob's self-discipline was,
+
+63
+00:03:10,941 --> 00:03:13,381
+and it elevates Reuben's birth as a moment
+
+64
+00:03:13,434 --> 00:03:16,901
+of intense spiritual and physical significance.
+
+65
+00:03:17,141 --> 00:03:21,141
+Rashi further supports his reading by citing parallel
+
+66
+00:03:21,237 --> 00:03:23,541
+uses of the root word "on" in the
+
+67
+00:03:23,608 --> 00:03:26,821
+books of Hosea and Isaiah, where it consistently
+
+68
+00:03:26,901 --> 00:03:29,141
+means strength or might.
+
+69
+00:03:29,269 --> 00:03:34,101
+This is classic Rashi methodology: using cross-references from
+
+70
+00:03:34,158 --> 00:03:36,901
+across the Hebrew Bible to anchor the meaning
+
+71
+00:03:36,954 --> 00:03:41,202
+of a single word.Jacob continues speaking to Reuben
+
+72
+00:03:41,250 --> 00:03:46,562
+with two phrases: "yeter se'et," superiority in dignity,
+
+73
+00:03:46,742 --> 00:03:51,043
+and "yeter az," superiority in power.
+
+74
+00:03:51,496 --> 00:03:54,683
+Rashi unpacks each one.
+
+75
+00:03:54,983 --> 00:03:59,283
+"Superiority in dignity," Rashi explains, refers to the
+
+76
+00:03:59,341 --> 00:04:02,163
+priesthood, the right to serve God in the
+
+77
+00:04:02,227 --> 00:04:04,323
+most elevated spiritual role.
+
+78
+00:04:04,583 --> 00:04:09,283
+The word "se'et," meaning a lifting up, alludes
+
+79
+00:04:09,390 --> 00:04:12,963
+to "nesi'at kapayim," the raising of the hands
+
+80
+00:04:12,995 --> 00:04:15,283
+that the priests perform when they pronounce the
+
+81
+00:04:15,340 --> 00:04:16,723
+priestly benediction.
+
+82
+00:04:17,403 --> 00:04:22,963
+"Superiority in power" refers to kingship, royal authority,
+
+83
+00:04:23,023 --> 00:04:25,523
+and Rashi supports this by citing a verse
+
+84
+00:04:25,555 --> 00:04:27,523
+from the book of Samuel where the word
+
+85
+00:04:27,683 --> 00:04:30,963
+"oz," strength, is used in the context of
+
+86
+00:04:31,043 --> 00:04:32,163
+a king.
+
+87
+00:04:32,376 --> 00:04:34,563
+So what Rashi is telling us is that
+
+88
+00:04:34,643 --> 00:04:38,083
+Reuben, as the firstborn, should have received three
+
+89
+00:04:38,163 --> 00:04:42,403
+crowns: the birthright, the priesthood, and the kingship.
+
+90
+00:04:42,703 --> 00:04:45,843
+And then comes the devastating turn.
+
+91
+00:04:46,043 --> 00:04:50,403
+Jacob asks, in Rashi's reading, "And what caused
+
+92
+00:04:50,443 --> 00:04:54,243
+you to lose all these?" The priesthood eventually
+
+93
+00:04:54,291 --> 00:04:57,283
+went to Levi, the kingship to Judah, and
+
+94
+00:04:57,303 --> 00:05:00,083
+the double portion of the birthright to Joseph.
+
+95
+00:05:00,403 --> 00:05:04,243
+Reuben's impulsive act, when he disturbed his father's
+
+96
+00:05:04,293 --> 00:05:07,043
+marital arrangements, cost him everything.
+
+97
+00:05:07,443 --> 00:05:10,163
+Rashi makes us feel the weight of that
+
+98
+00:05:10,259 --> 00:05:14,387
+loss.There is one more striking comment Rashi makes
+
+99
+00:05:14,440 --> 00:05:16,627
+in connection with these verses about Reuben.
+
+100
+00:05:16,827 --> 00:05:20,628
+The Torah uses the word "shadayim," which typically
+
+101
+00:05:20,681 --> 00:05:24,308
+means breasts, in a context that puzzles commentators.
+
+102
+00:05:24,601 --> 00:05:27,348
+Rashi connects this word not to its common
+
+103
+00:05:27,418 --> 00:05:30,148
+meaning but to the Aramaic translation found in
+
+104
+00:05:30,255 --> 00:05:33,428
+Onkelos of a word meaning "to cast down"
+
+105
+00:05:33,508 --> 00:05:37,108
+or "to shoot forth." Just as the Aramaic
+
+106
+00:05:37,161 --> 00:05:40,068
+in Onkelos translates the phrase about being cast
+
+107
+00:05:40,148 --> 00:05:43,028
+down from Mount Sinai with a related root,
+
+108
+00:05:43,108 --> 00:05:46,788
+Rashi reads "shadayim" here as an allusion to
+
+109
+00:05:46,828 --> 00:05:49,188
+something being shot forth like an arrow.
+
+110
+00:05:49,396 --> 00:05:54,228
+This is a daring and characteristically Rashi-like move:
+
+111
+00:05:54,281 --> 00:05:57,428
+he uses the Aramaic translation tradition to unlock
+
+112
+00:05:57,468 --> 00:05:59,588
+a Hebrew word that doesn't seem to fit
+
+113
+00:05:59,628 --> 00:06:02,548
+its context, revealing a hidden layer of meaning
+
+114
+00:06:02,588 --> 00:06:06,975
+beneath the surface of the text.Stepping back, what
+
+115
+00:06:07,045 --> 00:06:09,855
+emerges from Rashi's commentary on Vayechi is a
+
+116
+00:06:09,908 --> 00:06:12,495
+portrait of a commentator who refuses to let
+
+117
+00:06:12,535 --> 00:06:14,415
+a single word go unexamined.
+
+118
+00:06:14,525 --> 00:06:17,855
+Whether it's a seemingly redundant detail about Joseph
+
+119
+00:06:17,891 --> 00:06:20,335
+bringing his sons, or the precise meaning of
+
+120
+00:06:20,375 --> 00:06:24,015
+"oni" and "se'et" in Jacob's address to Reuben,
+
+121
+00:06:24,068 --> 00:06:26,818
+Rashi treats every syllable of the Torah as
+
+122
+00:06:26,883 --> 00:06:29,138
+deliberate and laden with meaning.
+
+123
+00:06:29,538 --> 00:06:32,018
+A major theme running through these comments is
+
+124
+00:06:32,038 --> 00:06:35,298
+the idea of potential, both realized and squandered.
+
+125
+00:06:35,565 --> 00:06:38,258
+Reuben had the potential for greatness in three
+
+126
+00:06:38,338 --> 00:06:40,498
+domains, yet lost them all.
+
+127
+00:06:40,765 --> 00:06:44,098
+Rashi also shows us how interconnected the Hebrew
+
+128
+00:06:44,151 --> 00:06:47,698
+Bible truly is, pulling verses from Hosea, Isaiah,
+
+129
+00:06:47,789 --> 00:06:51,058
+Samuel, and Exodus to illuminate a single passage
+
+130
+00:06:51,111 --> 00:06:52,018
+in Genesis.
+
+131
+00:06:52,218 --> 00:06:55,218
+His method teaches us that Torah study is
+
+132
+00:06:55,298 --> 00:06:58,818
+not passive reading but active investigation, a kind
+
+133
+00:06:58,845 --> 00:07:04,044
+of sacred detective work where every clue matters.Thank
+
+134
+00:07:04,084 --> 00:07:06,044
+you so much for joining me for this
+
+135
+00:07:06,092 --> 00:07:09,004
+week's episode of Rashi in Brief.
+
+136
+00:07:09,031 --> 00:07:12,284
+Shabbat Shalom, and I'll see you next week.
+
